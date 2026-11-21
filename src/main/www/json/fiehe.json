@@ -17544,12 +17544,13 @@
         {
           "id": "24",
           "date": "2026-06-21",
+          "checked": {"date": "2026-11-21", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "What I Am (Groove Chronicles Remix)", "performer": "Tin Tin Out feat. Emma Burton"},
               { "title": "Champagne", "performer": "Francis Mercier, Massala, LexBlaze"},
               { "title": "24 Hours", "performer": "Stormzy & Odeal"},
-              { "title": "Mental", "performer": "Laolu feat. Benni Ola"},
+              { "title": "Mental (Extended)", "performer": "Laolu feat. Benni Ola"},
               { "title": "Interrelation", "performer": "Sam Goku"},
               { "title": "Waves", "performer": "Nicky Elisabeth"},
               { "title": "The Fatal Shore", "performer": "Pond"},
@@ -17561,7 +17562,7 @@
             [
               { "time": "22:04", "title": "Ultramarin", "performer": "Der Assistent"},
               { "title": "House Of The Rising Sun", "performer": "Laid Back"},
-              { "title": "I Was There (Booka Shade Remix)", "performer": "Helsloot & Beacon"},
+              { "title": "I Was There (Booka Shade Extended Remix)", "performer": "Helsloot & Beacon"},
               { "title": "Vancouver", "performer": "Martyn"},
               { "title": "Face 2 Face", "performer": "TWOFACED"},
               { "title": "Sunset (HABITAAT Remix)", "performer": "Shima"},
