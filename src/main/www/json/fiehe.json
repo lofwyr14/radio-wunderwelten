@@ -17590,10 +17590,11 @@
         {
           "id": "25",
           "date": "2026-06-28",
+          "checked": {"date": "2026-11-28", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "Like That", "performer": "El-B"},
-              { "title": "I Can´t Believe I Loved Her", "performer": "Peven Everett & Bakey"},
+              { "title": "I Can´t Believe I Loved Her (The Rainfall Mix)/", "performer": "Peven Everett & Bakey"},
               { "title": "Blackout", "performer": "JD. Reid feat. Bok Bok & ReekO"},
               { "title": "Next Life", "performer": "Dusky feat. Rromarin"},
               { "title": "Nothing Could ´ve Made Me", "performer": "Kloyd feat. Winfried"},
@@ -17607,7 +17608,7 @@
             ],
             [
               { "time": "22:04", "title": "All Inside Aquarium", "performer": "Bodega"},
-              { "title": "Been Caught Stealing", "performer": "Jane´s Addiction"},
+              { "title": "Been Caught Stealing (12\" Remix Version)", "performer": "Jane´s Addiction"},
               { "title": "Dense ID", "performer": "Panthera Krause"},
               { "title": "We Surrender", "performer": "Echonomist & Oveous"},
               { "title": "Magic Bus", "performer": "The Who"},
@@ -17623,7 +17624,7 @@
               { "time": "23:04", "title": "Mach mich verliebt in dich", "performer": "Franzen"},
               { "title": "Mann am Telefon", "performer": "Der Assistent"},
               { "title": "Golden Hour", "performer": "Damians Ghost"},
-              { "title": "Teder", "performer": "Rafael & N.O.Y."},
+              { "title": "Teder (Extended)", "performer": "Rafael & N.O.Y."},
               { "title": "Unity Grain", "performer": "Efdemin"},
               { "title": "Karma (Eyezick Remix)", "performer": "Shima"},
               { "title": "2010", "performer": "Appollo Online"},
@@ -17632,7 +17633,7 @@
               { "title": "Seeing Red", "performer": "Dead Pioneers"},
               { "title": "Your Embrace (House Dub)  ", "performer": "DJ More Entropic"},
               { "title": "Rumbea Conmigo", "performer": "Rosa Pistola Presents: DJ Tetris Ft. DJ Giovanni Rios  "},
-              { "title": "Wo, man", "performer": "Peggy Gou feat. Ayra Starr"}
+              { "title": "Wo, man (Extended Mix)", "performer": "Peggy Gou feat. Ayra Starr"}
             ]
           ]
         },
