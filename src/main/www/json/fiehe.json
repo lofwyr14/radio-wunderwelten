@@ -17640,6 +17640,7 @@
         {
           "id": "26",
           "date": "2026-07-05",
+          "checked": {"date": "2026-12-02", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "Cut To Black", "performer": "The Bug Club"},
@@ -17647,18 +17648,19 @@
               { "title": "Siren Tiger", "performer": "Fundido"},
               { "title": "Etikite", "performer": "Maltitz & Max Joni"},
               { "title": "Bad Bara", "performer": "Chloe Caillet"},
-              { "title": "Buddha Blues (Todd Terry Remix)", "performer": "Shyfrin Alliance"},
+              { "title": "Buddha Blues (Todd Terry's Freeze Remix)", "performer": "Shyfrin Alliance"},
               { "title": "Evident 2 Me", "performer": "Cartel Madras feat. Jide"},
               { "title": "Hoverfly", "performer": "London Elektricity & Serpnt"},
               { "title": "Eclair", "performer": "D.Side"},
               { "title": "Operator", "performer": "Takeshis Cashew"},
               { "title": "Kakihana", "performer": "Post Clients"},
               { "title": "The Sugar", "performer": "Sweatson Klank"},
-              { "title": "Love I Never Had It So Good", "performer": "Ronny Jordan Meets DJ Krush"}
+              { "title": "Love I Never Had It So Good", "performer": "Ronny Jordan Meets DJ Krush"},
+              { "title": "Ghost Pepper", "performer": "J:Kenzo"}
             ],
             [
               { "time": "22:04", "title": "Love Struck", "performer": "J:Kenzo"},
-              { "title": "Is What They Say", "performer": "L-Side& Subsid"},
+              { "title": "Is What They Say", "performer": "L-Side & Subsid"},
               { "title": "New Life", "performer": "P Money & Whiney"},
               { "title": "Leviathan", "performer": "Freeform Five feat. Roisin Murphy"},
               { "title": "So Good To Me", "performer": "Van Allen"},
@@ -17673,26 +17675,28 @@
             [
               { "time": "23:04", "title": "Inside My Mind", "performer": "Marsolo"},
               { "title": "Fate", "performer": "Echosystem"},
-              { "title": "The Night", "performer": "Zimmer feat. Local Suicide"},
+              { "title": "The Night (Extended)", "performer": "Zimmer feat. Local Suicide"},
               { "title": "Grainy Dreams", "performer": "SMCK"},
               { "title": "All Sides Of Me", "performer": "ACUA feat. Jennylee & TT"},
               { "title": "Vanishing (Vanished Dub)", "performer": "The Bug feat. Dis Fig"},
               { "title": "Mourning Xun", "performer": "Linda Lo"},
               { "title": "Get Down", "performer": "Vaert"},
-              { "title": "I Was There (Booka Shade Remix)", "performer": "Helsloot & Beacon"}
+              { "title": "Good For The Soul", "performer": "Madonna"},
+              { "title": "I Was There (Booka Shade Extended Remix)", "performer": "Helsloot & Beacon"}
             ]
           ]
         },
         {
           "id": "27",
           "date": "2026-07-12",
+          "checked": {"date": "2026-12-05", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "Why Can´t I Be You?", "performer": "The Cure"},
               { "title": "Lunch Money", "performer": "Radio Free Alice"},
               { "title": "PVC Vest", "performer": "Miracle"},
               { "title": "You Know I´m No Good", "performer": "The Rolling Stones"},
-              { "title": "Buddha Blues (Todd Terry Remix)", "performer": "Shyfrin Alliance"},
+              { "title": "Buddha Blues (Todd Terry's Freeze Remix)", "performer": "Shyfrin Alliance"},
               { "title": "Get A Grip", "performer": "Fundido feat. Emma Dufaux"},
               { "title": "Feel It Out (Steffi Remix)", "performer": "Atrevido"},
               { "title": "Riot", "performer": "Ellen Allien"},
@@ -17711,7 +17715,7 @@
               { "title": "Out Of Tune", "performer": "Jeffrey Silverstein feat. Devendra Banhart"},
               { "title": "Walk On The Wild Side", "performer": "Lou Reed"},
               { "title": "Stranger Still", "performer": "Vetiver"},
-              { "title": "Blackout", "performer": "JD. Reid"}
+              { "title": "Inside", "performer": "JD. Reid"}
             ],
             [
               { "time": "23:04", "title": "Angelika", "performer": "Devendra Banhart"},
@@ -17723,7 +17727,7 @@
               { "title": "Tour Guide (Parkbreezy Remix)", "performer": "Shima"},
               { "title": "Seminal", "performer": "Antony Szmierek"},
               { "title": "Hypnotise", "performer": "Clouds Of Kouros"},
-              { "title": "Sonderwave", "performer": "Anuqram & Anulage"},
+              { "title": "Sonderwave (Extended Mix)", "performer": "Anuqram & Anulage"},
               { "title": "Shallow Hits", "performer": "Ebbb"},
               { "title": "Deutsche Militär", "performer": "Tom Taschenmesser"},
               { "title": "Yet", "performer": "Linda Lo"}
