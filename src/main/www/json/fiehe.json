@@ -17737,6 +17737,7 @@
         {
           "id": "28",
           "date": "2026-07-19",
+          "checked": {"date": "2026-12-12", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "Dark Days", "performer": "Yard Act"},
@@ -17745,8 +17746,8 @@
               { "title": "Calling My Name", "performer": "UNIIQU3 feat. Leonce & Cakes Da Killa"},
               { "title": "House Party", "performer": "Button Masher feat. Amanda Barise"},
               { "title": "Crystalize", "performer": "Kelela"},
-              { "title": "Party Time", "performer": "Tiga, Chris Lake & Aatig"},
-              { "title": "E O Bonde", "performer": "Skrillex feat. Chris Lake & RHR"},
+              { "title": "Party Time (Extended Mix)", "performer": "Tiga, Chris Lake & Aatig"},
+              { "title": "É o Bonde", "performer": "Skrillex feat. Chris Lake & RHR"},
               { "title": "Ambrosia", "performer": "Miracle"},
               { "title": "Favorite", "performer": "Eartheater"},
               { "title": "Places (Syreeta Remix)", "performer": "Rayzir"},
