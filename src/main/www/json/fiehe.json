@@ -17785,6 +17785,7 @@
         {
           "id": "29",
           "date": "2026-07-26",
+          "checked": {"date": "2026-12-19", "user": "jg"},
           "songs": [
             [
               { "time": "21:04", "title": "Sweet Water Pools", "performer": "The Screaming Blue Messiahs"},
@@ -17797,11 +17798,11 @@
               { "title": "All Wordz Are Made Up", "performer": "The Voidz"},
               { "title": "Walking At A Downtown Pace", "performer": "Parquet Courts"},
               { "title": "The End", "performer": "Flora From Kansas"},
-              { "title": "Gotta Believe", "performer": "Cozmic Cat"},
-              { "title": "Don´t Piss Me Off", "performer": "Kelela"}
+              { "title": "Gotta Believe", "performer": "Cozmic Cat"}
             ],
             [
-              { "time": "22:04", "title": "Tardis", "performer": "Greentea Peng"},
+              { "time": "22:04", "title": "Don´t Piss Me Off", "performer": "Kelela"},
+              { "title": "Tardis", "performer": "Greentea Peng"},
               { "title": "Weg hier raus", "performer": "Apsilon"},
               { "title": "Seminal", "performer": "Antony Szmierek"},
               { "title": "Desire", "performer": "Club Calimari"},
@@ -17812,13 +17813,13 @@
               { "title": "Kick Stones (The Boys)", "performer": "Westside Cowboy"},
               { "title": "They Told Me Jump, I Said How High", "performer": "The Sophs"},
               { "title": "Lonely In The Future", "performer": "The Strokes"},
-              { "title": "Tropic Of Cancer", "performer": "Asa Tate"},
-              { "title": "Keeps Me Awake", "performer": "DJ Carpenter"}
+              { "title": "Tropic Of Cancer", "performer": "Asa Tate"}
             ],
             [
-              { "time": "23:04", "title": "Take Me Home", "performer": "Francis Mercier, Wyclef Jean, Kah-Lo"},
+              { "time": "23:04", "title": "Keeps Me Awake", "performer": "DJ Carpenter"},
+              { "title": "Take Me Home", "performer": "Francis Mercier, Wyclef Jean, Kah-Lo"},
               { "title": "E-Question", "performer": "Sam Binga & Addison Groove"},
-              { "title": "Vida Nueva", "performer": "ALOT feat. Carlota Urdiales"},
+              { "title": "Vida Nueva (Extended Mix)", "performer": "ALOT feat. Carlota Urdiales"},
               { "title": "Billy Came Back", "performer": "This Is Lorelei"},
               { "title": "Cold", "performer": "Chelsea Wolfe"},
               { "title": "Don´t Look Back", "performer": "Eartheater"},
